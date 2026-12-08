@@ -1,10 +1,10 @@
 {
   "hashes": {
-    "darwin": "sha256:0azizawi0a1qkwacjm22abbi4x014sy1sl3p80drl6cn38nq4znh",
-    "darwin-arm64": "sha256:0w4l8wnsx6wx74b1vdjjhfxvi5dji6apf3sb71si6aqp7cz50dx5",
-    "linux-arm64": "sha256:17g5cr4dagmc9a4s23xw8bh77ls2mlicmnyylkg89yz1bgrqaf3n",
-    "linux-armhf": "sha256:041py6wv3fxdi5m4n8dgkfyj2b67c9hgm8qvcv64a7nz5hgqkj3q",
-    "linux-x64": "sha256:1wcv97hranb6493fl7l0shk4vz1wkxmzi0m02mq6z464igihbm14"
+    "darwin": "sha256:194snq7vdzd1wy72yfbgszxsddzca4acvbqpkana5m00xk8vyxly",
+    "darwin-arm64": "sha256:1g845sssx3m48j3ygfib72kf6bjz51npd1bjndjwxh8g0m59a35a",
+    "linux-arm64": "sha256:14hrwgiqhagfp26ang566j5n0f82066y002p0fwgvaimjjl09myi",
+    "linux-armhf": "sha256:0nxnrilw1pvjz7px7qvj3xc1n5zwp1g6l7n2b2y2xmp7hwc2mgyq",
+    "linux-x64": "sha256:1i17zwdsmd3d473v1l58hcwj1ny1bmvjxv6ivwmclvaahb55gcjc"
   },
-  "version": "1.149.0"
+  "version": "1.149.1"
 }
