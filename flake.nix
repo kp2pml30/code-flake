@@ -15,7 +15,7 @@
     {
       overlays.default = final: prev:
         let
-          vscodeSystem = systems.${final.system};
+          vscodeSystem = systems.${final.stdenv.hostPlatform.system};
         in
         {
           vscode = prev.vscode.overrideAttrs (oldAttrs: rec {
